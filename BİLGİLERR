@@ -1,0 +1,12 @@
+Kişiler:
+Oyuncu-1: kart-1, kart-2
+Oyuncu-2: kart-3, kart-4
+Oyuncu-3: kart-5, kart-6
+
+Kartlar:
+kart-1: 3, 5, 7, 12, 18
+kart-2: 1, 4, 9, 15, 20
+kart-3: 2, 6, 8, 13, 19
+kart-4: 5, 10, 14, 16, 17
+kart-5: 1, 3, 7, 11, 20
+kart-6: 4, 8, 9, 14, 15
